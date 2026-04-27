@@ -1,0 +1,3 @@
+'use client';
+import { Copy, Download } from 'lucide-react';
+export default function AIResultBox({ title='Hasil AI', result, onExport }) { if(!result) return null; return <div className="rounded-2xl border bg-white/80 p-4"><h3 className="font-semibold">{title}</h3><pre className="mt-2 whitespace-pre-wrap font-sans text-sm">{result}</pre><div className="mt-3 flex gap-2"><button onClick={()=>navigator.clipboard.writeText(result)} className="rounded-xl border px-3 py-2 text-sm"><Copy size={14} className="inline"/> Copy</button>{onExport && <button onClick={onExport} className="rounded-xl border px-3 py-2 text-sm"><Download size={14} className="inline"/> Export TXT</button>}</div></div>; }

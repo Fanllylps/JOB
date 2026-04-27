@@ -1,0 +1,13 @@
+{
+  "name": "LokerMate AI",
+  "short_name": "LokerMate",
+  "description": "AI job tracker for fresh graduates",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff7d6",
+  "theme_color": "#facc15",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

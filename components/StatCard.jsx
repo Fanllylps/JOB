@@ -1,0 +1,1 @@
+export default function StatCard({ label, value }) { return <div className="rounded-2xl border bg-white/70 p-4 backdrop-blur"><p className="text-xs text-zinc-500">{label}</p><p className="text-2xl font-bold">{value}</p></div>; }
